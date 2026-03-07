@@ -27,12 +27,6 @@ Scroll through your entire chat history and remove every message you've ever sen
 
 ## 📦 Installation
 
-### From Chrome Web Store
-
-> Coming soon.
-
-### Manual Installation (Developer Mode)
-
 1. Download or clone this repository
 2. Open Chrome and navigate to `chrome://extensions`
 3. Enable **Developer mode** (toggle in the top-right corner)
