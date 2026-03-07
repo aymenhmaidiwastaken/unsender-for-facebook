@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Unsender for Facebook",
+  "version": "1.0.0",
+  "description": "Unsend all your sent messages in any Facebook Messenger conversation with one click. Scrolls entire chat history.",
+  "icons": {
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "permissions": ["activeTab", "scripting", "debugger"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon-48.png",
+      "128": "icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/messages/*", "https://www.messenger.com/*"],
+      "css": ["content.css"]
+    }
+  ]
+}
